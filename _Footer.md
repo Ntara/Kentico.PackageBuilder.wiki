@@ -1,1 +1,1 @@
-Copyright © 2013-2017 Ntara, Inc. All rights reserved.
+Copyright © 2017 Ntara, Inc. All rights reserved.
