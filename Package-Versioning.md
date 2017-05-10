@@ -26,7 +26,7 @@ As with any command-line interface, this value could also be set from an environ
 PackageBuilder.exe -module:Acme.Module -version:1.0.0-CI%build.number%
 ```
 
-In either case, the version specified in the Kentico admin will be replaced by the command-line declaration. In the above example, a `%build.number%` of `1.0.0-CI20170510` would produce the package file `Acme.Module_1.0.0-CI20170510.nupkg`.
+In either case, the version specified in the Kentico admin will be replaced by the command-line declaration. In the above example, a `%build.number%` of `20170510` would produce the package file `Acme.Module_1.0.0-CI20170510.nupkg`.
 
 # Extracting Version Information by Assembly Attribute
 
