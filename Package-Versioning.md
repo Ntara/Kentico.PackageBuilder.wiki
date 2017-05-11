@@ -36,7 +36,7 @@ It is also possible to extract a package version from the assembly attributes of
 PackageBuilder.exe -module:Acme.Module -version:assembly=Acme.Module.dll,assemblyAttribute=AssemblyInformationalVersion
 ```
 
-> **Important:** The assembly path must be located in (or relative to) the website root or `bin` directories. Absolute file paths are also permitted.
+> **Important:** Assembly file paths are relative to the website root or `bin` directories. Absolute file paths to other locations are also permitted provided that appropriate read permissions are assigned.
 
 It is not necessary to specify an assembly name unless it differs from the module code name. The following directive is functionally identical to the previous example.
 
@@ -47,7 +47,7 @@ PackageBuilder.exe -module:Acme.Module -version:assembly,assemblyAttribute=Assem
 The following assembly attributes are currently supported:
 
 | Attribute Type                               | Description                      |
-| -------------------------------------------- | -------------------------------- |
+|:-------------------------------------------- |:-------------------------------- |
 | AssemblyVersion                              | The assembly identity version    |
 | AssemblyFileVersion *(default)*              | The assembly file version        |
 | AssemblyInformationalVersion *(recommended)* | The assembly version information |
