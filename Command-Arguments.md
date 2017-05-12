@@ -166,7 +166,7 @@ For more detailed information see the [Package Versioning](Package-Versioning) s
 PackageBuilder.exe -module:<codename> -version:<object>
 ```
 
-where `<codename>` represents the Kentico module code name.
+where `<codename>` represents the Kentico module code name and `<object>` prepresents either a manual version or assembly version reference described in the following examples.
 
 ### Examples
 
@@ -187,9 +187,9 @@ PackageBuilder.exe -module:Acme.Module -version:assembly,assemblyAttribute=Assem
 
 PackageBuilder.exe -module:Acme.Module -version:assembly=CustomLibrary.dll
 
-PackageBuilder.exe -module:Acme.Module -version:assembly="D:\Custom Modules\CustomLibrary.dll"
+PackageBuilder.exe -module:Acme.Module -version:assembly=CustomLibrary.dll,assemblyAttribute=AssemblyInformationalVersion
 
-PackageBuilder.exe -module:Acme.Module -version:assembly=Acme.Module.dll,assemblyAttribute=AssemblyInformationalVersion
+PackageBuilder.exe -module:Acme.Module -version:assembly="D:\Custom Modules\CustomLibrary.dll"
 ```
 
 > **Note:** Using the argument property `assembly` or `assembly=*` will automatically detect assembly files matching the module code name `<codename>.dll` or `<codename>.exe` from the website root or `bin` directories. If no `assemblyAttribute` property is specified, the `AssemblyFileVersion` attribute will be used by default.
