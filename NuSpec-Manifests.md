@@ -1,8 +1,8 @@
 # Overview
 
-The most versatile method of customizing a module package is by declaring a  *NuSpec* (.nuspec) package specification file.
+The most versatile method of customizing a module package is by declaring a  *NuSpec* (.nuspec) package specification.
 
-The *NuSpec* file is an XML manifest that contains package metadata used to both build the package, and provide additional information to consumers. This manifest is always included in the final *NuGet* (.nupkg) package file.
+The *NuSpec* file is an XML manifest that contains package metadata used to both build the package, and provide additional information to consumers. This manifest is always included in the final *NuGet* (.nupkg) package.
 
 For a more detailed explaination see the official [.nuspec schema](https://docs.microsoft.com/en-us/nuget/schema/nuspec) documentation.
 
@@ -54,7 +54,7 @@ In this example, anywhere the `$summary$` or `$tags$` tokens are used in the *Nu
 
 # Including Files
 
-The *NuSpec* manifest also allows the ability to include additional files to the final *NuGet* (.nupkg) package file.
+The *NuSpec* manifest also allows the ability to include additional files in the final *NuGet* (.nupkg) module package.
 
 The following manifest will include a `License.txt` file and replace the default `Readme.txt` included by the native Kentico module export.
 

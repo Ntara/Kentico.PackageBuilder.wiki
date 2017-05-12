@@ -10,7 +10,7 @@ By default, the module metadata and version for an installation package are mana
 
 [[/Images/KenticoModuleAdmin_General.png]]
 
-The following command will produce a *NuGet* (.nupkg) package file identical to one produced by clicking the **Create installation package** button.
+The following command will produce a *NuGet* (.nupkg) package identical to one produced by clicking the **Create installation package** button.
 
 ```
 PackageBuilder.exe -module:Acme.Module
@@ -36,7 +36,7 @@ In either case, the version specified in the Kentico admin will be replaced by t
 
 # Extracting Version Information by Assembly Attribute
 
-It is also possible to extract a package version from the attributes of a compiled assembly. For example, when version information is updated in the `AssemblyInfo.cs` file manually or injected dynamically during an automated build, the same version can be used by `Package Builder` to generate the final *NuGet* (.nupkg) package file.
+It is also possible to extract a package version from the attributes of a compiled assembly. For example, when version information is updated in the `AssemblyInfo.cs` file manually or injected dynamically during an automated build, the same version can be used by `Package Builder` to generate the final *NuGet* (.nupkg) package.
 
 ```
 PackageBuilder.exe -module:Acme.Module -version:assembly=Acme.Module.dll,assemblyAttribute=AssemblyInformationalVersion
