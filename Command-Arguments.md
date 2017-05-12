@@ -7,9 +7,9 @@ Available commands are listed below.
 | [-metadata](#-metadata)     | Overrides generated NuSpec metadata properties.              |          |
 | [-module](#-module)         | The module code name.                                        |    ✓     |
 | [-nuspec](#-nuspec)         | The NuSpec file path (absolute or relative to the CMS root). |          |
-| [-output](#-output)         | Specifies the package output directory (absolute or relative to the CMS root). <br/> The default path is 'CMSSiteUtils/Export'. |          |
-| [-properties](#-properties) | Defines a set of property tokens where each occurrence of $token$ in the specified NuSpec file <br/> will be replaced with the given value. |          |
-| [-version](#-version)       | Sets the package version explicitly or resolves the version by assembly attribute. |          |
+| [-output](#-output)         | Specifies the package output directory (absolute or relative <br/> to the CMS root). The default path is 'CMSSiteUtils/Export'. |          |
+| [-properties](#-properties) | Defines a set of property tokens where each occurrence of <br>$token$ in the specified NuSpec file will be replaced <br> with the given value. |          |
+| [-version](#-version)       | Sets the package version explicitly or resolves the <br/> version by assembly attribute. |          |
 
 <!------------------------------------------------------------------------------>
 
