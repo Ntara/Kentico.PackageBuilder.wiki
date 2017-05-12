@@ -142,7 +142,7 @@ PackageBuilder.exe -module:Acme.Module -output:"D:\Packages\Custom Modules"
 
 # -properties
 
-Defines a set of property tokens where each occurrence of $token$ in the specified NuSpec file will be replaced with the given value.
+Defines a set of property tokens where each occurrence of $token$ in the specified *NuSpec* (.nuspec) file will be replaced with the given value.
 
 For more detailed information see the [NuSpec Manifests](NuSpec-Manifests) section.
 
