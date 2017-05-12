@@ -57,12 +57,12 @@ where `<codename>` represents the Kentico module code name and `<object>` repres
 
 ### Options
 
-| Property    | Description                                              |
-|:------------|:-------------------------------------------------------- |
-| id          | The case-insensitive package identifier.                 |
-| title       | The human-friendly title of the package for UI display.  |
-| description | The package long description for UI display.             |
-| authors     | A comma-separated list of package authors.               |
+| Property     | Description                                             |
+|:------------ |:------------------------------------------------------- |
+| id           | The case-insensitive package identifier.                |
+| title        | The human-friendly title of the package for UI display. |
+| description  | The package long description for UI display.            |
+| authors      | A comma-separated list of package authors.              |
 
 ### Examples
 
@@ -100,7 +100,7 @@ PackageBuilder.exe -module:Acme.Module
 
 The *NuSpec* (.nuspec) package specification file path (absolute or relative to the website root). 
 
-For more detailed information see the [NuSpec Files](NuSpec-Files) section.
+For more detailed information see the [NuSpec Manifests](NuSpec-Manifests) section.
 
 ### Usage
 
@@ -108,7 +108,7 @@ For more detailed information see the [NuSpec Files](NuSpec-Files) section.
 PackageBuilder.exe -module:<codename> -nuspec:<nuspecfile>
 ```
 
-where `<codename>` represents the Kentico module code name.
+where `<codename>` represents the Kentico module code name and `<nuspecfile>` represents a *NuSpec* (.nuspec) package specification file path.
 
 > **Note:** Single quotes `'` or double quotes `"` are required to declare paths with spaces.
 
@@ -144,10 +144,12 @@ PackageBuilder.exe -module:Acme.Module -output:"D:\Packages\Custom Modules"
 
 Defines a set of property tokens where each occurrence of $token$ in the specified NuSpec file will be replaced with the given value.
 
+For more detailed information see the [NuSpec Manifests](NuSpec-Manifests) section.
+
 ### Usage
 
 ```
-PackageBuilder.exe -module:<codename> -nuspecfile:<nuspecfile> -properties:<object>
+PackageBuilder.exe -module:<codename> -nuspec:<nuspecfile> -properties:<object>
 ```
 
 where `<codename>` represents the Kentico module code name, `<nuspecfile>` represents a *NuSpec* (.nuspec) package specification file path, and `<object>` represents a comma-delimited list of token names and values.
