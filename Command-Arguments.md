@@ -6,8 +6,8 @@ Available commands are listed below.
 | [-help or ?](#-help)        | Displays help information and examples.                      |          |
 | [-metadata](#-metadata)     | Overrides generated NuSpec metadata properties.              |          |
 | [-module](#-module)         | The module code name.                                        |    ✓     |
-| [-nuspec](#-nuspec)         | The NuSpec file path (absolute or relative to the CMS root). |          |
-| [-output](#-output)         | Specifies the package output directory (absolute or relative <br/> to the CMS root). The default path is 'CMSSiteUtils/Export'. |          |
+| [-nuspec](#-nuspec)         | The NuSpec file path (absolute or relative to the website root). |          |
+| [-output](#-output)         | Specifies the package output directory (absolute or relative <br/> to the website root). The default path is 'CMSSiteUtils/Export'. |          |
 | [-properties](#-properties) | Defines a set of property tokens where each occurrence of <br>$token$ in the specified NuSpec file will be replaced <br> with the given value. |          |
 | [-version](#-version)       | Sets the package version explicitly or resolves the <br/> version by assembly attribute. |          |
 
@@ -35,10 +35,11 @@ Displays help information and examples.
 
 ```
 PackageBuilder.exe -help
+
 PackageBuilder.exe ?
 ```
 
-> **Note:** The `-?` and `\?` aliases are also accepted help directives.
+> **Note:** The `-?` and `\?` aliases are also accepted help aliases.
 
 <!------------------------------------------------------------------------------>
 
@@ -67,6 +68,7 @@ where `<codename>` represents the Kentico module code name and `<object>` repres
 
 ```
 PackageBuilder.exe -module:Acme.Module -metadata:title="Acme Management Module"
+
 PackageBuilder.exe -module:Acme.Module -metadata:id=Acme.Kentico.Module,title="Acme Management Module"
 ```
 
@@ -86,11 +88,17 @@ PackageBuilder.exe -module:<codename>
 
 where `<codename>` represents the Kentico module code name.
 
+### Examples
+
+```
+PackageBuilder.exe -module:Acme.Module
+```
+
 <!------------------------------------------------------------------------------>
 
 # -nuspec
 
-The *NuSpec* (.nuspec) package specification file path (absolute or relative to the CMS root). 
+The *NuSpec* (.nuspec) package specification file path (absolute or relative to the website root). 
 
 For more detailed information see the [NuSpec Files](NuSpec-Files) section.
 
@@ -108,7 +116,7 @@ where `<codename>` represents the Kentico module code name.
 
 # -output
 
-Specifies the package output directory (absolute or relative to the CMS root). The default path is 'CMSSiteUtils/Export'.
+Specifies the package output directory (absolute or relative to the website root). The default path is 'CMSSiteUtils/Export'.
 
 ### Usage
 
@@ -122,7 +130,9 @@ where `<codename>` represents the Kentico module code name and `<path>` the pack
 
 ```
 PackageBuilder.exe -module:Acme.Module -output:Packages\Modules
+
 PackageBuilder.exe -module:Acme.Module -output:"Packages\Custom Modules"
+
 PackageBuilder.exe -module:Acme.Module -output:"D:\Packages\Custom Modules"
 ```
 
@@ -157,3 +167,37 @@ PackageBuilder.exe -module:<codename> -version:<object>
 ```
 
 where `<codename>` represents the Kentico module code name.
+
+### Examples
+
+#### Manual Versionioning
+
+```
+PackageBuilder.exe -module:Acme.Module -version:1.0.0-CI20170510
+
+PackageBuilder.exe -module:Acme.Module -version:1.0.0-CI%build.number%
+```
+
+#### Versioning by Assembly Attribute
+
+```
+PackageBuilder.exe -module:Acme.Module -version:assembly
+
+PackageBuilder.exe -module:Acme.Module -version:assembly,assemblyAttribute=AssemblyInformationalVersion
+
+PackageBuilder.exe -module:Acme.Module -version:assembly=CustomLibrary.dll
+
+PackageBuilder.exe -module:Acme.Module -version:assembly="D:\Custom Modules\CustomLibrary.dll"
+
+PackageBuilder.exe -module:Acme.Module -version:assembly=Acme.Module.dll,assemblyAttribute=AssemblyInformationalVersion
+```
+
+> **Note:** Using the argument property `assembly` or `assembly=*` will automatically detect assembly files matching the module code name `<codename>.dll` or `<codename>.exe` from the website root or `bin` directories. If no `assemblyAttribute` property is specified, the `AssemblyFileVersion` attribute will be used by default.
+
+The following assembly attributes are currently supported:
+
+| Attribute Type                               | Description                      |
+|:-------------------------------------------- |:-------------------------------- |
+| AssemblyVersion                              | The assembly identity version    |
+| AssemblyFileVersion *(default)*              | The assembly file version        |
+| AssemblyInformationalVersion *(recommended)* | The assembly version information |

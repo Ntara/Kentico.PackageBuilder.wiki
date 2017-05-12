@@ -1,3 +1,9 @@
+# Overview
+
+The package identifier `<id>` and the version number `<version>` are the two most important values in the manifest because they uniquely distinguish your module from others in the package repository like [nuget.org](https://www.nuget.org/).
+
+The version of the package should follow the *Major.Minor.Patch* [Semantic Versioning](http://semver.org/) pattern and must be unique for every release you distribute.
+
 # Versioning from the Kentico Admin
 
 By default, the module metadata and version for an installation package are managed from the **Modules** application of the Kentico admin.
@@ -30,7 +36,7 @@ In either case, the version specified in the Kentico admin will be replaced by t
 
 # Extracting Version Information by Assembly Attribute
 
-It is also possible to extract a package version from the assembly attributes of a compiled assembly. For example, when version information is updated in the `AssemblyInfo.cs` file manually or injected dynamically during an automated build, the same version can be used by `Package Builder` to generate the final *NuGet* (.nupkg) package file.
+It is also possible to extract a package version from the attributes of a compiled assembly. For example, when version information is updated in the `AssemblyInfo.cs` file manually or injected dynamically during an automated build, the same version can be used by `Package Builder` to generate the final *NuGet* (.nupkg) package file.
 
 ```
 PackageBuilder.exe -module:Acme.Module -version:assembly=Acme.Module.dll,assemblyAttribute=AssemblyInformationalVersion
@@ -38,7 +44,7 @@ PackageBuilder.exe -module:Acme.Module -version:assembly=Acme.Module.dll,assembl
 
 > **Important:** Assembly file paths are relative to the website root or `bin` directories. Absolute file paths to other locations are also permitted provided that appropriate read permissions are assigned.
 
-It is not necessary to specify an assembly name unless it differs from the module code name. The following directive is functionally identical to the previous example.
+It is not necessary to specify an assembly name unless it differs from the module code name. The following command is functionally identical to the previous example.
 
 ```
 PackageBuilder.exe -module:Acme.Module -version:assembly,assemblyAttribute=AssemblyInformationalVersion
