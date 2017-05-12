@@ -52,7 +52,7 @@ In this example, anywhere the `$summary$` or `$tags$` tokens are used in the *Nu
 
 > **Important:** By design, pre-defined tokens cannot be replaced by the [-properties](Command-Arguments#-properties) command. These values must be explicitly overridden through the [-metadata](Command-Arguments#-metadata) and [-version](Command-Arguments#-version) commands respectively.
 
-# Including Files
+# Including Additional Files
 
 The *NuSpec* manifest also allows the ability to include additional files in the final *NuGet* (.nupkg) module package.
 

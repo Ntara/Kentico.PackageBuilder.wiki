@@ -110,7 +110,7 @@ PackageBuilder.exe -module:<codename> -nuspec:<nuspecfile>
 
 where `<codename>` represents the Kentico module code name and `<nuspecfile>` represents a *NuSpec* (.nuspec) package specification file path.
 
-> **Note:** Single quotes `'` or double quotes `"` are required to declare paths with spaces.
+> **Note:** Using the command `-nuspec` without a value or `-nuspec=*` will automatically detect `.nuspec` files matching the module code name `<codename>.nuspec` from the website root directory. As with other commands, file paths with spaces will require single quotes `'` or double quotes `"`.
 
 <!------------------------------------------------------------------------------>
 
