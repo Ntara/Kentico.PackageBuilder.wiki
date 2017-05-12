@@ -50,7 +50,7 @@ PackageBuilder.exe -module:Acme.Module
 
 In this example, anywhere the `$summary$` or `$tags$` tokens are used in the *NuSpec* file, they will be replaced by the value declared in the [-properties](Command-Arguments#-properties) command.
 
-> **Important:** By design, pre-defined tokens cannot be overridden through the <br/> [-properties](Command-Arguments#-properties) command. These values must be explicitly overidden through the [-metadata](Command-Arguments#-metadata) and [-version](Command-Arguments#-version) commands respectively.
+> **Important:** By design, pre-defined tokens cannot be overridden through the [-properties](Command-Arguments#-properties) command. These values must be explicitly overidden through the [-metadata](Command-Arguments#-metadata) and [-version](Command-Arguments#-version) commands respectively.
 
 # Including Files
 
