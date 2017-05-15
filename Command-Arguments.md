@@ -110,7 +110,7 @@ PackageBuilder.exe -module:<codename> -nuspec:<nuspecfile>
 
 where `<codename>` represents the Kentico module code name and `<nuspecfile>` represents a *NuSpec* (.nuspec) package specification file path.
 
-> **Note:** Using the command `-nuspec` without a value or `-nuspec=*` will automatically detect `.nuspec` files matching the module code name `<codename>.nuspec` from the website root directory. As with other commands, file paths with spaces will require single quotes `'` or double quotes `"`.
+> **Note:** Using the command `-nuspec` without a value or `-nuspec=*` will automatically detect `.nuspec` files matching the module code name (`<codename>.nuspec`) from the website root directory. As with other commands, file paths with spaces will require single quotes `'` or double quotes `"`.
 
 <!------------------------------------------------------------------------------>
 
@@ -194,7 +194,7 @@ PackageBuilder.exe -module:Acme.Module -version:assembly=CustomLibrary.dll,assem
 PackageBuilder.exe -module:Acme.Module -version:assembly="D:\Custom Modules\CustomLibrary.dll"
 ```
 
-> **Note:** Using the argument property `assembly` or `assembly=*` will automatically detect assembly files matching the module code name `<codename>.dll` or `<codename>.exe` from the website root or `bin` directories. If no `assemblyAttribute` property is specified, the `AssemblyFileVersion` attribute will be used by default.
+> **Note:** Using the argument property `assembly` or `assembly=*` will automatically detect assembly files matching the module code name (`<codename>.dll` or `<codename>.exe`) from the website root or `bin` directories. If no `assemblyAttribute` property is specified, the `AssemblyFileVersion` attribute will be used by default.
 
 The following assembly attributes are currently supported:
 
