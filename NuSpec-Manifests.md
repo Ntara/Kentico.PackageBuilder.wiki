@@ -4,9 +4,7 @@ The most versatile method of customizing a module package is by declaring a  *Nu
 
 The *NuSpec* file is an XML manifest that contains package metadata used to both build the package, and provide additional information to consumers. This manifest is always included in the final *NuGet* (.nupkg) package.
 
-For a more detailed explaination see the official [.nuspec schema](https://docs.microsoft.com/en-us/nuget/schema/nuspec) documentation.
-
-# Minimum Requirements
+# Manifest Schema
 
 The following manifest represents the *minimum* required *NuSpec* (.nuspec) file structure to successfully build a Kentico module package.
 
@@ -21,6 +19,8 @@ The following manifest represents the *minimum* required *NuSpec* (.nuspec) file
     </metadata>
 </package>
 ```
+
+For a more detailed explanation see the official [.nuspec schema](https://docs.microsoft.com/en-us/nuget/schema/nuspec) documentation.
 
 # Replacement Tokens
 
