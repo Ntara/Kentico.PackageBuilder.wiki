@@ -1,5 +1,3 @@
-# Overview
-
 The package identifier `<id>` and the version number `<version>` are the two most important values in the manifest because they uniquely distinguish your module from others in the package repository like [nuget.org](https://www.nuget.org/).
 
 The version of the package should follow the *Major.Minor.Patch* [Semantic Versioning](http://semver.org/) pattern and must be unique for every release you distribute.
