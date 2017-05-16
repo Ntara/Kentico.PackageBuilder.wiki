@@ -168,7 +168,7 @@ For more detailed information see the [Package Versioning](Package-Versioning) s
 PackageBuilder.exe -module:<codename> -version:<object>
 ```
 
-where `<codename>` represents the Kentico module code name and `<object>` prepresents either a manual version or assembly version reference described in the following examples.
+where `<codename>` represents the Kentico module code name and `<object>` represents either a manual version or assembly version reference described in the following examples.
 
 ### Examples
 
