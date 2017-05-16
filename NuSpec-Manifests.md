@@ -1,5 +1,3 @@
-# Overview
-
 The most versatile method of customizing a module package is by declaring a  *NuSpec* (.nuspec) package specification.
 
 The *NuSpec* file is an XML manifest that contains package metadata used to both build the package, and provide additional information to consumers. This manifest is always included in the final *NuGet* (.nupkg) package.

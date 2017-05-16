@@ -1,5 +1,3 @@
-# Introduction
-
 The `Package Builder` export tool allows more finite control over the creation of Kentico module installation packages with command-line support for continuous integration environments.
 
 # Installation
