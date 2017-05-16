@@ -1,7 +1,7 @@
 ## Introduction
 
 - [Overview](Home)
-- [Installation](Home#Installation)
+- [Getting Started](Getting-Started)
 
 ## Advanced Features
 
