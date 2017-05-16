@@ -1,15 +1,15 @@
-# Introduction
+## Introduction
 
 - [Overview](Home)
 - [Installation](Home#Installation)
 
-# Command-line Interface (CLI)
+## Advanced Features
 
 - [Command Arguments](Command-Arguments)
 - [NuSpec Manifests](NuSpec-Manifests)
 - [Package Versioning](Package-Versioning)
 
-# Support
+## Support
 
 - [Troubleshooting](Troubleshooting)
 - [Licensing](Licensing)
