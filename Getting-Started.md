@@ -32,7 +32,7 @@ It is critical that developers observe Kentico best practices when packaging mod
 - [Creating Custom Modules](https://docs.kentico.com/k10/custom-development/creating-custom-modules)
 - [Creating a Packageable Module](https://docs.kentico.com/k10/custom-development/creating-custom-modules/creating-installation-packages-for-modules/example-creating-a-packageable-module) (Recommended)
 
-# Getting Started
+# Creating Module Packages
 
 > **Important:**
 The `PackageBuilder.exe` application must execute from the `bin` directory of a valid Kentico CMS installation. This allows the native module export to include all database objects, libraries, and file dependencies related to the specified module instance.
