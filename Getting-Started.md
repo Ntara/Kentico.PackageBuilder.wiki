@@ -18,7 +18,7 @@ PM> Install-Package Ntara.Kentico-10.0.PackageBuilder
 
 # Creating Kentico Modules
 
-[[/Images/KenticoModuleAdmin_General.png]]
+[[/Images/KenticoModuleAdmin_General.png|alt=Kentico Module Administration]]
 
 It is critical that developers observe Kentico best practices when packaging modules for distribution. These patterns are thoroughly documented by Kentico and available online:
 

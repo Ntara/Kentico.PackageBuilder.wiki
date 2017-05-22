@@ -6,7 +6,7 @@ The version of the package should follow the *Major.Minor.Patch* [Semantic Versi
 
 By default, the module metadata and version for an installation package are managed from the **Modules** application of the Kentico admin.
 
-[[/Images/KenticoModuleAdmin_General.png]]
+[[/Images/KenticoModuleAdmin_General.png|alt=Kentico Module Administration]]
 
 The following command will produce a *NuGet* (.nupkg) package identical to one produced by clicking the **Create installation package** button.
 

@@ -36,7 +36,7 @@ The following pre-defined tokens are available:
 
 The values of these tokens stem from module metadata defined in the Kentico admin or the replacement values declared by the [-metadata](Command-Arguments#-metadata) and [-version](Command-Arguments#-version) commands.
 
-[[/Images/KenticoModuleAdmin_General.png]]
+[[/Images/KenticoModuleAdmin_General.png|alt=Kentico Module Administration]]
 
 It is also possible to declare custom tokens through the [-properties](Command-Arguments#-properties) command as follows:
 
