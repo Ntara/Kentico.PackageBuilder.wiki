@@ -12,4 +12,5 @@
 ## Support
 
 - [Troubleshooting](Troubleshooting)
+- [Contributing](Contributing)
 - [Licensing](Licensing)
