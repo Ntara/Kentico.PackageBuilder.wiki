@@ -30,6 +30,13 @@ Release binaries are available for all of the following platforms and .NET Frame
   - *.NET Framework 4.5*
   - *.NET Framework 4.6*
 
+  ## Kentico 11.0
+
+[Package Builder](https://www.nuget.org/packages/Ntara.Kentico-11.0.PackageBuilder/)  for Kentico 11
+
+  - *.NET Framework 4.6*
+  - *.NET Framework 4.7*
+
 # Licensing
 
 Source code is made available under terms of the [MIT license](Licensing).
